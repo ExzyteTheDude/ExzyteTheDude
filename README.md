@@ -5,10 +5,10 @@ Most of my production repos stay **private**, so here's the quick highlight reel
 
 ---
 
-### 🚀 Flagship Projects
+### Flagship Projects
 - **[VexGuard — Anti-Theft System](https://play.google.com/store/apps/details?id=com.exzyte3d.vexguard.antithieft)** *(Private Repo · Live on Google Play)*  
   Full-featured Android anti-theft app built in Java with Room Database, Firebase, and Cloudinary API.  
-  [🌐 Live Website](https://vexguard-antitheft-system.vercel.app/) · [▶️ VexGuard YouTube](https://www.youtube.com/@vexguard-app)
+  [Live Website](https://vexguard-antitheft-system.vercel.app/) · [VexGuard YouTube](https://www.youtube.com/@vexguard-app)
 - **Interactive Environmental & Scientific Simulations** *(Private Repos · Unity)*  
   Real-time simulations with interactive controls and live data—including an industrial waste pollution sim (air & water emissions) and enzyme reaction simulations.
 - **3D Physics & Destruction Chaos** *(Blender · [Exzyte3D](https://www.youtube.com/@Exzyte3D))*  
@@ -20,14 +20,14 @@ Most of my production repos stay **private**, so here's the quick highlight reel
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 - **Mobile & Web:** Android Studio (Java), Flutter, Room DB, Firebase, Cloudinary, Web Systems
 - **Simulation & 3D:** Unity (C#), Blender (Physics, Fluids, Destruction, Addon Dev), Adobe Suite
 - **Embedded:** C, AVR / ATmega32
 
 ---
 
-### 📫 Find Me
+### Find Me
 - **YouTube (3D & Tutorials):** [Exzyte3D](https://www.youtube.com/@Exzyte3D)
 - **YouTube (App Demos):** [VexGuard-APP](https://www.youtube.com/@vexguard-app)
 - **Live App:** [VexGuard on Google Play](https://play.google.com/store/apps/details?id=com.exzyte3d.vexguard.antithieft)
