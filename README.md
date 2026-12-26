@@ -8,10 +8,10 @@
 ---
 
 ###  Products & Apps
-- **[VexGuard](https://play.google.com/store/apps/details?id=com.exzyte3d.vexguard.antithieft&hl=en)** — Android anti-theft security ecosystem. Your phone's personal bodyguard. *(Java, Kotlin, Firebase, SQLite)*  
+- **[VexGuard](https://play.google.com/store/apps/details?id=com.exzyte3d.vexguard.antithieft&hl=en)** — Android anti-theft security ecosystem. Your phone's personal bodyguard.
   [Website](https://vexguard-antitheft-system.vercel.app)
 
-- **[VexZen](https://play.google.com/store/apps/details?id=com.exzyte3d.vexzen.focus&hl=en)** — Focus and productivity app built around distraction control and protected focus sessions. *(Kotlin, ViewModel, Room, WorkManager)*  
+- **[VexZen](https://play.google.com/store/apps/details?id=com.exzyte3d.vexzen.focus&hl=en)** — Focus and productivity app built around distraction control and protected focus sessions. 
   [Web Platform](https://vexzen-website.vercel.app)
 
 - **[Exzyte 3D Hub](https://play.google.com/store/apps/details?id=com.exzyte3d.brand.app&hl=en)** — My business companion for client requests and project management, with real-time synchronization.
