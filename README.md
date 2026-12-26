@@ -2,7 +2,8 @@
 
 > I build things that do more than just run. From Android security systems and hybrid backends to interactive scientific simulations and physics-driven destruction.
 >
-> I ship products, engineer systems, and occasionally make computers calculate things that probably shouldn't exist. 
+> I ship products, engineer systems, and occasionally make computers calculate things that probably shouldn't exist.
+> 
 > Most production code stays private. Here's what I've actually built.
 
 ---
