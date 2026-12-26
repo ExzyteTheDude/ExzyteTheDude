@@ -1,4 +1,4 @@
-# Hey, I'm Exzyte — or just "Dude" (Emmanuel Moses Mpyambala) 👋
+# Hey, I'm Exzyte — or just Dude👋. Emmanuel Moses Mpyambala is the guy who gets blamed for the invoices.
 
 > I build things that do more than just run. From Android security systems and hybrid backends to interactive scientific simulations and physics-driven destruction.
 >
