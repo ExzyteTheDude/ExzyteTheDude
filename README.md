@@ -1,4 +1,4 @@
-# Hey, I'm Emmanuel Moses Mpyambala (`ExzyteTheDude`) 👋
+# Hey, I'm Exzyte or just 'Dude' ( Emmanuel Moses Mpyambala ) 👋
 
 Computer Engineer building Android internals, backend systems, web apps, and physics-driven 3D. Most production repos stay private; here is what is shipped.
 
@@ -12,7 +12,6 @@ Computer Engineer building Android internals, backend systems, web apps, and phy
 - **Scientific Physics & Chemistry Simulations** — Molecular dynamics, reactions, waves, and thermodynamics (Blender, Unity, C#, Python). [Playlist](https://www.youtube.com/playlist?list=PLmH6Ylb_pwzqNQN2VdtPAAZ83G8l21csm)
 - **Industrial Waste Environmental Simulation** — Soil, water table, and atmospheric dispersion modeling. [Playlist](https://www.youtube.com/playlist?list=PLmH6Ylb_pwzqNQN2VdtPAAZ83G8l21csm)
 - **Short Films & Destruction/Fluid Work** — [Exzyte3D on YouTube](https://www.youtube.com/@Exzyte3D)
-- **Public Repo Highlights** — `Exzyte3D_Rig_Dominator_Blender_Addon`, `ATmega32_Output_Compare_Wavefom_Generator`
 
 ### Stack
 - **Web & Backend:** Next.js, TypeScript, Tailwind CSS, FastAPI, Spring Boot, PostgreSQL, Supabase, SQLite
