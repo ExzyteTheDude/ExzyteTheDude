@@ -11,10 +11,10 @@
 
 ###  Products & Apps
 - **[VexGuard](https://play.google.com/store/apps/details?id=com.exzyte3d.vexguard.antithieft&hl=en)** — Android anti-theft security ecosystem. Your phone's personal bodyguard. *(Java, Kotlin, Firebase, SQLite)*  
-  🌐 [Website](https://vexguard-antitheft-system.vercel.app)
+  [Website](https://vexguard-antitheft-system.vercel.app)
 
 - **[VexZen](https://play.google.com/store/apps/details?id=com.exzyte3d.vexzen.focus&hl=en)** — Focus and productivity app built around distraction control and protected focus sessions. *(Kotlin, ViewModel, Room, WorkManager)*  
-  🌐 [Web Platform](https://vexzen-website.vercel.app)
+  [Web Platform](https://vexzen-website.vercel.app)
 
 - **[Exzyte 3D Hub](https://play.google.com/store/apps/details?id=com.exzyte3d.brand.app&hl=en)** — My business companion for client requests and project management, with real-time synchronization.
 
@@ -27,17 +27,17 @@
 I'm particularly interested in simulations, procedural systems, and physics-driven visuals. Why animate something manually when you can make the physics engine do the destruction? 😂
 
 - **Scientific Physics & Chemistry Simulations** — Molecular dynamics, chemical reactions, waves, thermodynamics, and interactive laboratory experiments. *(Blender, Unity, C#, Python)*  
-  ▶️ [Watch the simulations](https://www.youtube.com/playlist?list=PLmH6Ylb_pwzqNQN2VdtPAAZ83G8l21csm)
+   [Watch the simulations](https://www.youtube.com/playlist?list=PLmH6Ylb_pwzqNQN2VdtPAAZ83G8l21csm)
 
 - **Industrial Environmental Simulation** — Interactive modeling of industrial pollution, atmospheric dispersion, soil contamination, and water systems.  
-  ▶️ [Watch the project](https://www.youtube.com/playlist?list=PLmH6Ylb_pwzqNQN2VdtPAAZ83G8l21csm)
+   [Watch the project](https://www.youtube.com/playlist?list=PLmH6Ylb_pwzqNQN2VdtPAAZ83G8l21csm)
 
 - **Cinematic 3D & Destruction** — Procedural effects, fluid simulations, destruction systems, and short cinematic projects.  
-  ▶️ [Exzyte3D on YouTube](https://www.youtube.com/@Exzyte3D)
+   [Exzyte3D on YouTube](https://www.youtube.com/@Exzyte3D)
 
 ---
 
-### 🛠 My Engineering Toolkit
+### My Engineering Toolkit
 
 | Domain | Technologies |
 |---|---|
@@ -58,13 +58,13 @@ I like my development environment capable of handling serious workloads.
 - **RAM:** 32GB DDR5 4800MT/s (Dual Channel)
 - **Display:** 15.6" QHD 240Hz
 
-**ASUS ROG Strix SCAR 15 (2022).** Built for development, simulation, rendering, and the occasional gaming session. 🔥
+**ASUS ROG Strix SCAR 15 (2022).** Built for development, simulation, rendering, and the occasional gaming session. 
 
 ---
 
 ### Currently
 
-- 🚀 **Building:** VexZen Web Platform and expanding my product ecosystem.
+- 🚀 **Building:** VexGuard and expanding the ecosystem.
 - 🧪 **Exploring:** More intelligent systems, backend architecture, and physics-driven simulation pipelines.
 - 🎮 **Experimenting:** Unity simulations, procedural destruction, and complex visual systems.
 - 🤝 **Open to:** Collaborations involving software engineering, Android systems, scientific simulations, and 3D/web integration.
