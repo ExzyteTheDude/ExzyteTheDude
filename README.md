@@ -40,10 +40,10 @@ I'm particularly interested in simulations, procedural systems, and physics-driv
 | Domain | Technologies |
 |---|---|
 | **Web & Backend** | Next.js, TypeScript, Tailwind CSS, FastAPI, Spring Boot |
-| **Databases & Cloud** | PostgreSQL, Supabase, Firebase, SQLite, Cloudinary |
-| **Mobile Development** | Android, Java, Kotlin, Flutter, Dart |
+| **Databasess** | PostgreSQL, Supabase, Firebase, No-SQL, SQLite |
+| **Mobile Development** | Android Studio, Java, Kotlin, Flutter, Dart |
+| **Desktop Development** | Tauri, Rust |
 | **3D & Simulation** | Blender, Unity, C#, Python |
-| **Tools** | Git, Android Studio |
 
 ---
 
