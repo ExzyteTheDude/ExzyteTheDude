@@ -1,7 +1,5 @@
 # Hey, I'm Exzyte — or just "Dude" (Emmanuel Moses Mpyambala) 👋
 
-> **Computer Engineer | Product Builder | Systems Architect | 3D & Simulation Developer**
->
 > I build things that do more than just run. From Android security systems and hybrid backends to interactive scientific simulations and physics-driven destruction.
 >
 > I ship products, engineer systems, and occasionally make computers calculate things that probably shouldn't exist. 
