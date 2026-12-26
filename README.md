@@ -50,15 +50,14 @@ I'm particularly interested in simulations, procedural systems, and physics-driv
 
 ### The Machine Behind the Madness
 
-I like my development environment **ROG STRIX SCAR LAPTOP**, capable of handling serious workloads.
+I like my development environment **ASUS ROG STRIX SCAR LAPTOP**, capable of handling serious workloads.
 
 - **CPU:** Intel Core i7-12700H
 - **GPU:** NVIDIA RTX (Full TGP)
 - **RAM:** 32GB DDR5
 - **Display:** 15.6" QHD 240Hz
 
-**ASUS ROG Strix SCAR 15 (2022).** Built for development, simulation, rendering, and the occasional gaming session. 
-
+Built for development, simulation, rendering, and serious gaming sessions because I'm a gamer just as much as I'm an engineer!
 ---
 
 ### Currently
