@@ -4,13 +4,12 @@
 >
 > I build things that do more than just run. From Android security systems and hybrid backends to interactive scientific simulations and physics-driven destruction.
 >
-> I ship products, engineer systems, and occasionally make computers calculate things that probably shouldn't exist. 💀  
+> I ship products, engineer systems, and occasionally make computers calculate things that probably shouldn't exist. 
 > Most production code stays private. Here's what I've actually built.
 
 ---
 
-### 🚀 Products & Apps
-
+###  Products & Apps
 - **[VexGuard](https://play.google.com/store/apps/details?id=com.exzyte3d.vexguard.antithieft&hl=en)** — Android anti-theft security ecosystem. Your phone's personal bodyguard. *(Java, Kotlin, Firebase, SQLite)*  
   🌐 [Website](https://vexguard-antitheft-system.vercel.app)
 
@@ -23,7 +22,7 @@
 
 ---
 
-### 🎬 Simulations, 3D & Controlled Chaos
+###  Simulations, 3D & Controlled Chaos
 
 I'm particularly interested in simulations, procedural systems, and physics-driven visuals. Why animate something manually when you can make the physics engine do the destruction? 😂
 
@@ -50,7 +49,7 @@ I'm particularly interested in simulations, procedural systems, and physics-driv
 
 ---
 
-### 🖥 The Machine Behind the Madness
+### The Machine Behind the Madness
 
 I like my development environment capable of handling serious workloads.
 
@@ -63,7 +62,7 @@ I like my development environment capable of handling serious workloads.
 
 ---
 
-### 🔭 Currently
+### Currently
 
 - 🚀 **Building:** VexZen Web Platform and expanding my product ecosystem.
 - 🧪 **Exploring:** More intelligent systems, backend architecture, and physics-driven simulation pipelines.
